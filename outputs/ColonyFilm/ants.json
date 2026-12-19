@@ -1,0 +1,14 @@
+[
+["flood","YOU","You're a fire ant. Water is pouring into your home."],
+["escape","RISING WATER","You race up the last dry tunnel. But outside, the ground is disappearing."],
+["island","NO BOAT?","You're stranded with thousands of your sisters. What do you build a boat out of?"],
+["join","EACH OTHER","Each other. You grab a neighbor with your jaws. She hooks her feet onto the next ant."],
+["spread","LIVING RAFT","More ants climb on. The ones on top walk to the edge and lock in, spreading the raft wider."],
+["below","UNDERNEATH","But wait. If you're on the bottom, how do you breathe?"],
+["air","TRAPPED AIR","Zoom in. Your body repels water. Tiny pockets of air cling to you and get caught between your neighbors."],
+["float","AIR + ANTS","That trapped air helps you breathe. It also makes the whole raft more buoyant."],
+["reach","LAND AHEAD","Now there's a stem just out of reach. Watch what happens at the edge."],
+["bridge","A LIVING BRIDGE","As ants keep joining in one spot, a narrow arm grows out from the raft."],
+["land","DRY LAND","It touches the stem. You climb up, and the boat starts to come apart."],
+["end","THE CREW","Because every single piece of your lifeboat can walk away."]
+]

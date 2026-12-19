@@ -1,0 +1,22 @@
+services:
+  studio:
+    image: colony-studio:local
+    platform: linux/amd64
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - ./state/data:/studio/outputs/Studio/data
+      - ./state/Daily:/studio/outputs/Daily
+      - ./state/Renders:/studio/outputs/Renders
+      - ./state/codex:/home/studio/.codex
+      - ./private:/run/colony:ro
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "3"

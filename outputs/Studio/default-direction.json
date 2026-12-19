@@ -1,0 +1,14 @@
+{
+  "seconds": 20,
+  "mode": "Rotate",
+  "brief": "Start on the mystery. For informative shorts, show a familiar subject with a hidden detail already visible. Reveal an unexpected intermediate action halfway through, then finish on a familiar scale comparison or image that changes the opening on replay. For humor, demonstrate a real idea and break the logic with a last-second visual punchline.",
+  "mix": [
+    "Informative",
+    "Absurd comedy",
+    "Dark humor",
+    "Brainrot",
+    "What if?"
+  ],
+  "reference": "https://www.instagram.com/reel/DfZBJdPIlzD/",
+  "renderer": "illustrated"
+}

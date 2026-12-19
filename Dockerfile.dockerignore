@@ -1,0 +1,14 @@
+**
+!outputs/Studio/*.py
+!outputs/Studio/static/
+!outputs/Studio/static/**
+!outputs/ColonyFilm/*.py
+!outputs/ColonyFilm/ants.json
+!work/kokoro.onnx
+!work/voices.bin
+!work/whisper-tiny/model.bin
+!work/whisper-tiny/config.json
+!work/whisper-tiny/tokenizer.json
+!work/whisper-tiny/vocabulary.txt
+!work/ant[0-9][0-9].png
+!outputs/Studio/default-direction.json
